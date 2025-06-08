@@ -12,7 +12,7 @@ Welcome to the documentation for this repository.
 
 ## Getting Started
 
-For instructions on setting up and running the projects, see the [Get Started guide](../GetStarted.md).
+For instructions on setting up and running the projects, see the [Get Started guide](https://github.com/Jacquesvdberg92/DevTrust-TestTask/wiki/Get-started).
 
 ---
 
